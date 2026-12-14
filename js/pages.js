@@ -85,5 +85,9 @@ const pages = {
   "fence-collages": {
     "text": "",
     "media": "3-downsample.webp\n3-sort.webp\n4-clean-sort.webp\n4-downsample.webp\n4-sort.webp\n2-sort.webp\n2-radial.webp\n3-radial.webp | 4-radial.webp\n"
+  },
+  "hand-perspectives": {
+    "text": "",
+    "media": "red-line.mp4\nthumb-war-crop.mp4\npost-shower.mp4\n"
   }
 };

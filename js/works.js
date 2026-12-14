@@ -29,19 +29,19 @@ const works = [
     //--------------- ART ---------------\\
 
   {
-    id: "hand-perspectives",
-    title: "Hand Perspectives",
-    year: "2026",
-    thumbnail: "works/hand-perspectives/red-line-thumbnail.webp",
-    description: `A series of intimate and subversive videos recorded from the perspective of my right hand. `,
-    tags: ["art"],
-  },
-  {
     id: "core-apple",
     title: "Core Apple",
     year: "2026",
     thumbnail: "works/core-apple/thumbnail.webp",
     description: `A program written in C++ which simulates sand-like behaviors in the pixels of an image. `,
+    tags: ["art"],
+  },
+  {
+    id: "hand-perspectives",
+    title: "Hand Perspectives",
+    year: "2026",
+    thumbnail: "works/hand-perspectives/red-line-thumbnail.webp",
+    description: `A series of intimate and subversive videos recorded from the perspective of my right hand. `,
     tags: ["art"],
   },
   {
